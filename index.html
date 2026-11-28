@@ -4,129 +4,144 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>A S Construction | Building Your Dreams</title>
-<meta name="description" content="A S Construction - Residential and commercial construction, planning and renovation services.">
+<meta name="description" content="A S Construction - Building construction, renovation and architectural services.">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#080808;color:white}
-:root{--gold:#d6ad55;--black:#080808}
-header{padding:18px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292929;position:sticky;top:0;background:#080808;z-index:10}
-.logo{font-size:25px;font-weight:bold;color:var(--gold)}
-.logo span{color:white}
-nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+body{background:#101010;color:#fff;font-family:Arial,sans-serif;line-height:1.7}
+:root{--gold:#d5ad60;--black:#101010}
+header{background:#090909;padding:18px 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #806331;position:sticky;top:0;z-index:10}
+.logo{font-size:25px;font-weight:bold;color:var(--gold);letter-spacing:2px}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:white;text-decoration:none;font-size:14px}
 nav a:hover{color:var(--gold)}
-.hero{min-height:580px;padding:100px 8%;display:flex;align-items:center;background:linear-gradient(90deg,#080808 15%,rgba(8,8,8,.82)),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600') center/cover}
-.hero-content{max-width:700px}
-.tag{color:var(--gold);letter-spacing:4px;font-size:13px}
-h1{font-size:clamp(38px,6vw,68px);margin:20px 0;line-height:1.1}
-h1 span{color:var(--gold)}
-.hero p{color:#ccc;line-height:1.8;font-size:17px}
-.btn{display:inline-block;background:var(--gold);color:black;padding:14px 25px;text-decoration:none;font-weight:bold;margin-top:28px;border-radius:3px}
-section{padding:75px 8%}
-.heading{text-align:center;margin-bottom:40px}
-.heading h2{font-size:34px;margin-bottom:12px}
-.heading span{color:var(--gold)}
-.heading p{color:#aaa}
-.services,.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{background:#151515;padding:28px;border:1px solid #292929;border-radius:6px}
-.card h3{color:var(--gold);margin-bottom:15px}
-.card p{color:#bbb;line-height:1.7}
-.project{background:#151515;border:1px solid #292929;border-radius:6px;overflow:hidden}
-.project img{width:100%;height:180px;object-fit:cover}
-.project-info{padding:20px}
-.project-info h3{color:var(--gold);margin-bottom:10px}
-.project-info p{color:#aaa;font-size:14px;line-height:1.6}
-.status{color:#d6ad55;font-size:12px;margin-top:12px;display:block}
-.about{background:#111;line-height:1.9;color:#ccc;text-align:center}
-.about h2{color:white;margin-bottom:20px}
-.contact{background:#111;text-align:center}
-.contact p{color:#ccc;margin:12px}
-.contact a{color:var(--gold);text-decoration:none}
-footer{text-align:center;padding:25px;color:#aaa;border-top:1px solid #292929}
-@media(max-width:650px){
-header{flex-direction:column;gap:15px}
-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-nav a{margin:0;font-size:12px}
-.hero{min-height:480px;padding:70px 7%}
-section{padding:55px 6%}
+button,.gold-btn{background:var(--gold);color:#111;border:0;padding:11px 20px;font-weight:bold;cursor:pointer;text-decoration:none;border-radius:3px}
+.hero{min-height:590px;display:flex;align-items:center;padding:70px 9%;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:650px}
+.eyebrow{color:var(--gold);letter-spacing:4px;font-size:13px}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.15;margin:20px 0}
+h1 span,.gold{color:var(--gold)}
+.hero p{font-size:17px;color:#ddd;margin-bottom:28px}
+section{padding:80px 9%}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title h2{font-size:35px;color:var(--gold)}
+.section-title p{color:#bbb;margin-top:8px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about img{width:100%;border-radius:5px}
+.about h2{font-size:34px;color:var(--gold);margin-bottom:15px}
+.about p{color:#ccc;margin-bottom:15px}
+.services{background:#181818}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.service,.project{background:#222;border:1px solid #493b24;padding:28px;border-radius:5px}
+.service .symbol{font-size:32px;color:var(--gold)}
+.service h3{color:var(--gold);margin:12px 0}
+.service p{color:#ccc}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.project img{width:100%;height:190px;object-fit:cover;border-radius:4px}
+.project h3{color:var(--gold);margin-top:12px}
+.project p{color:#bbb}
+.why{background:#181818;text-align:center}
+.contact{background:#101010;text-align:center}
+.contact p{color:#ccc;margin:12px 0 25px}
+footer{background:#080808;text-align:center;padding:25px;color:#aaa;border-top:1px solid #493b24}
+footer span{color:var(--gold)}
+@media(max-width:750px){
+ header{padding:15px 5%;flex-wrap:wrap;gap:12px}
+ nav{width:100%;justify-content:center;gap:13px;flex-wrap:wrap}
+ nav a{font-size:12px}
+ .hero{min-height:520px;padding:55px 7%}
+ section{padding:60px 7%}
+ .about,.grid,.projects{grid-template-columns:1fr}
 }
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">A S <span>CONSTRUCTION</span></div>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</nav>
+ <div class="logo">A S CONSTRUCTION</div>
+ <nav>
+  <a href="#home" data-en="Home" data-ta="முகப்பு">Home</a>
+  <a href="#about" data-en="About" data-ta="எங்களைப் பற்றி">About</a>
+  <a href="#services" data-en="Services" data-ta="சேவைகள்">Services</a>
+  <a href="#projects" data-en="Projects" data-ta="பணிகள்">Projects</a>
+  <a href="#contact" data-en="Contact" data-ta="தொடர்பு">Contact</a>
+  <button onclick="toggleLanguage()" id="language">தமிழ்</button>
+ </nav>
 </header>
 
 <div class="hero" id="home">
-<div class="hero-content">
-<div class="tag">WELCOME TO A S CONSTRUCTION</div>
-<h1>Building Your <span>Dreams</span> Into Reality</h1>
-<p>We build quality homes and commercial spaces with trust, care and excellence.</p>
-<p>உங்கள் கனவு இல்லத்தை தரத்துடனும் நம்பிக்கையுடனும் கட்டித் தருகிறோம்.</p>
-<a class="btn" href="#contact">CONTACT US</a>
-</div>
+ <div class="hero-content">
+  <div class="eyebrow" data-en="QUALITY • TRUST • EXCELLENCE" data-ta="தரம் • நம்பிக்கை • சிறப்பு">QUALITY • TRUST • EXCELLENCE</div>
+  <h1 data-en="Building Your Dreams Into Reality." data-ta="உங்கள் கனவுகளை நனவாக்குகிறோம்.">Building Your Dreams Into Reality.</h1>
+  <p data-en="We create beautiful spaces with quality construction, thoughtful design and dedicated service." data-ta="தரமான கட்டுமானம், சிறந்த வடிவமைப்பு மற்றும் அர்ப்பணிப்பான சேவையுடன் அழகான கட்டிடங்களை உருவாக்குகிறோம்.">We create beautiful spaces with quality construction, thoughtful design and dedicated service.</p>
+  <a href="#contact" class="gold-btn" data-en="Get In Touch" data-ta="தொடர்பு கொள்ளுங்கள்">Get In Touch</a>
+ </div>
 </div>
 
 <section id="about" class="about">
-<div class="heading"><h2>About <span>Us</span></h2></div>
-<p>A S Construction is focused on creating quality residential and commercial spaces. Our goal is to turn your dream building into reality through careful planning and quality construction.</p>
-<p>தரமான கட்டுமானம், சிறந்த திட்டமிடல் மற்றும் வாடிக்கையாளர் நம்பிக்கையே எங்கள் நோக்கம்.</p>
+ <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85" alt="Modern architecture">
+ <div>
+  <h2 data-en="About A S Construction" data-ta="A S Construction பற்றி">About A S Construction</h2>
+  <p data-en="Welcome to A S Construction. We are dedicated to creating quality spaces that bring your vision to life." data-ta="A S Construction நிறுவனத்திற்கு உங்களை வரவேற்கிறோம். உங்கள் கனவுகளை தரமான கட்டிடங்களாக உருவாக்க அர்ப்பணிப்புடன் செயல்படுகிறோம்.">Welcome to A S Construction. We are dedicated to creating quality spaces that bring your vision to life.</p>
+  <p data-en="Our focus is on quality workmanship, careful planning and customer satisfaction." data-ta="தரமான வேலைப்பாடு, திட்டமிடல் மற்றும் வாடிக்கையாளர் திருப்தி ஆகியவை எங்கள் முக்கிய நோக்கங்கள்.">Our focus is on quality workmanship, careful planning and customer satisfaction.</p>
+  <a href="#contact" class="gold-btn" data-en="Contact Us" data-ta="எங்களைத் தொடர்பு கொள்ள">Contact Us</a>
+ </div>
 </section>
 
-<section id="services">
-<div class="heading">
-<h2>Our <span>Services</span></h2>
-<p>Complete construction solutions for your needs</p>
-</div>
-<div class="services">
-<div class="card"><h3>Residential Construction</h3><p>Independent houses, villas and dream homes.</p></div>
-<div class="card"><h3>Commercial Construction</h3><p>Commercial buildings and business spaces.</p></div>
-<div class="card"><h3>Renovation</h3><p>Home renovation, remodeling and improvements.</p></div>
-<div class="card"><h3>Planning & Design</h3><p>Building planning and design consultation.</p></div>
-</div>
+<section class="services" id="services">
+ <div class="section-title">
+  <h2 data-en="Our Services" data-ta="எங்கள் சேவைகள்">Our Services</h2>
+  <p data-en="Complete solutions for your construction needs" data-ta="உங்கள் கட்டுமானத் தேவைகளுக்கான முழுமையான தீர்வுகள்">Complete solutions for your construction needs</p>
+ </div>
+ <div class="grid">
+  <div class="service"><div class="symbol">⌂</div><h3 data-en="Building Construction" data-ta="கட்டிடக் கட்டுமானம்">Building Construction</h3><p data-en="Residential and commercial building construction." data-ta="வீடுகள் மற்றும் வணிகக் கட்டிடங்கள் கட்டுமானம்.">Residential and commercial building construction.</p></div>
+  <div class="service"><div class="symbol">✧</div><h3 data-en="Interior Design" data-ta="உள் அலங்காரம்">Interior Design</h3><p data-en="Beautiful and functional interior spaces." data-ta="அழகான மற்றும் பயனுள்ள உள் அலங்கார வடிவமைப்பு.">Beautiful and functional interior spaces.</p></div>
+  <div class="service"><div class="symbol">⚒</div><h3 data-en="Renovation" data-ta="புதுப்பித்தல்">Renovation</h3><p data-en="Renovation and improvement of existing buildings." data-ta="ஏற்கனவே உள்ள கட்டிடங்களைப் புதுப்பித்தல்.">Renovation and improvement of existing buildings.</p></div>
+ </div>
 </section>
 
 <section id="projects">
-<div class="heading">
-<h2>Our <span>Projects</span></h2>
-<p>Our construction project portfolio</p>
-</div>
-<div class="projects">
-<div class="project">
-<img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700" alt="Completed house">
-<div class="project-info"><h3>Completed Projects</h3><p>Our successfully completed construction projects will be displayed here.</p><span class="status">COMPLETED</span></div>
-</div>
-<div class="project">
-<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=700" alt="Construction work">
-<div class="project-info"><h3>Ongoing Projects</h3><p>Construction projects currently in progress will be displayed here.</p><span class="status">IN PROGRESS</span></div>
-</div>
-<div class="project">
-<img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=700" alt="Building design">
-<div class="project-info"><h3>Upcoming Projects</h3><p>Future construction projects and planned developments.</p><span class="status">UPCOMING</span></div>
-</div>
-</div>
+ <div class="section-title">
+  <h2 data-en="Our Projects" data-ta="எங்கள் கட்டிடப் பணிகள்">Our Projects</h2>
+  <p data-en="A glimpse of architectural inspiration" data-ta="எங்கள் கட்டிட வடிவமைப்புகளின் சில காட்சிகள்">A glimpse of architectural inspiration</p>
+ </div>
+ <div class="projects">
+  <div class="project"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="House"><h3 data-en="Modern Homes" data-ta="நவீன வீடுகள்">Modern Homes</h3><p data-en="Thoughtful residential design." data-ta="சிறப்பான குடியிருப்பு வடிவமைப்பு.">Thoughtful residential design.</p></div>
+  <div class="project"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="Building"><h3 data-en="Commercial Buildings" data-ta="வணிகக் கட்டிடங்கள்">Commercial Buildings</h3><p data-en="Spaces designed for business." data-ta="வணிகத்திற்கான கட்டிடங்கள்.">Spaces designed for business.</p></div>
+  <div class="project"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80" alt="Interior"><h3 data-en="Interior Spaces" data-ta="உள் அலங்காரப் பணிகள்">Interior Spaces</h3><p data-en="Comfort meets elegant design." data-ta="வசதியும் அழகிய வடிவமைப்பும்.">Comfort meets elegant design.</p></div>
+ </div>
 </section>
 
-<section id="contact" class="contact">
-<div class="heading"><h2>Contact <span>Us</span></h2></div>
-<p>Let's build your dream together!</p>
-<p>Call: <a href="tel:7305389189">7305389189</a></p>
-<p>Call: <a href="tel:8124240026">8124240026</a></p>
-<a class="btn" href="https://wa.me/917305389189">CHAT ON WHATSAPP</a>
+<section class="why">
+ <div class="section-title">
+  <h2 data-en="Why Choose Us?" data-ta="எங்களை ஏன் தேர்வு செய்ய வேண்டும்?">Why Choose Us?</h2>
+  <p data-en="Quality work. Honest communication. Dedicated service." data-ta="தரமான பணி. நேர்மையான அணுகுமுறை. அர்ப்பணிப்பான சேவை.">Quality work. Honest communication. Dedicated service.</p>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="section-title">
+  <h2 data-en="Let's Build Together" data-ta="ஒன்றாகக் கனவுகளை உருவாக்குவோம்">Let's Build Together</h2>
+  <p data-en="Have a project in mind? Contact A S Construction today." data-ta="உங்களிடம் கட்டுமானத் திட்டம் உள்ளதா? இன்றே A S Construction-ஐ தொடர்பு கொள்ளுங்கள்.">Have a project in mind? Contact A S Construction today.</p>
+ </div>
+ <a class="gold-btn" href="https://wa.me/91XXXXXXXXXX" data-en="WhatsApp Enquiry" data-ta="WhatsApp மூலம் விசாரிக்க">WhatsApp Enquiry</a>
 </section>
 
 <footer>
-<p>© 2026 A S Construction. All Rights Reserved.</p>
-<p>Building Your Dreams Into Reality</p>
+ <p>© 2026 <span>A S Construction</span>. All Rights Reserved.</p>
+ <p data-en="Building Your Dreams Into Reality." data-ta="உங்கள் கனவுகளை நனவாக்குகிறோம்.">Building Your Dreams Into Reality.</p>
 </footer>
 
+<script>
+let tamil=false;
+function toggleLanguage(){
+ tamil=!tamil;
+ document.querySelectorAll('[data-en]').forEach(el=>{
+  el.textContent=tamil?el.dataset.ta:el.dataset.en;
+ });
+ document.getElementById('language').textContent=tamil?'English':'தமிழ்';
+ document.documentElement.lang=tamil?'ta':'en';
+}
+</script>
 </body>
 </html>
