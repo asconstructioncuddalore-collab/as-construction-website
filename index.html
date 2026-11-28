@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A S Construction | Building Your Dreams</title>
+<meta name="description" content="A S Construction - Residential and commercial construction, planning and renovation services.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#080808;color:white}
+:root{--gold:#d6ad55;--black:#080808}
+header{padding:18px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292929;position:sticky;top:0;background:#080808;z-index:10}
+.logo{font-size:25px;font-weight:bold;color:var(--gold)}
+.logo span{color:white}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+nav a:hover{color:var(--gold)}
+.hero{min-height:580px;padding:100px 8%;display:flex;align-items:center;background:linear-gradient(90deg,#080808 15%,rgba(8,8,8,.82)),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600') center/cover}
+.hero-content{max-width:700px}
+.tag{color:var(--gold);letter-spacing:4px;font-size:13px}
+h1{font-size:clamp(38px,6vw,68px);margin:20px 0;line-height:1.1}
+h1 span{color:var(--gold)}
+.hero p{color:#ccc;line-height:1.8;font-size:17px}
+.btn{display:inline-block;background:var(--gold);color:black;padding:14px 25px;text-decoration:none;font-weight:bold;margin-top:28px;border-radius:3px}
+section{padding:75px 8%}
+.heading{text-align:center;margin-bottom:40px}
+.heading h2{font-size:34px;margin-bottom:12px}
+.heading span{color:var(--gold)}
+.heading p{color:#aaa}
+.services,.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:#151515;padding:28px;border:1px solid #292929;border-radius:6px}
+.card h3{color:var(--gold);margin-bottom:15px}
+.card p{color:#bbb;line-height:1.7}
+.project{background:#151515;border:1px solid #292929;border-radius:6px;overflow:hidden}
+.project img{width:100%;height:180px;object-fit:cover}
+.project-info{padding:20px}
+.project-info h3{color:var(--gold);margin-bottom:10px}
+.project-info p{color:#aaa;font-size:14px;line-height:1.6}
+.status{color:#d6ad55;font-size:12px;margin-top:12px;display:block}
+.about{background:#111;line-height:1.9;color:#ccc;text-align:center}
+.about h2{color:white;margin-bottom:20px}
+.contact{background:#111;text-align:center}
+.contact p{color:#ccc;margin:12px}
+.contact a{color:var(--gold);text-decoration:none}
+footer{text-align:center;padding:25px;color:#aaa;border-top:1px solid #292929}
+@media(max-width:650px){
+header{flex-direction:column;gap:15px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+nav a{margin:0;font-size:12px}
+.hero{min-height:480px;padding:70px 7%}
+section{padding:55px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">A S <span>CONSTRUCTION</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<div class="tag">WELCOME TO A S CONSTRUCTION</div>
+<h1>Building Your <span>Dreams</span> Into Reality</h1>
+<p>We build quality homes and commercial spaces with trust, care and excellence.</p>
+<p>உங்கள் கனவு இல்லத்தை தரத்துடனும் நம்பிக்கையுடனும் கட்டித் தருகிறோம்.</p>
+<a class="btn" href="#contact">CONTACT US</a>
+</div>
+</div>
+
+<section id="about" class="about">
+<div class="heading"><h2>About <span>Us</span></h2></div>
+<p>A S Construction is focused on creating quality residential and commercial spaces. Our goal is to turn your dream building into reality through careful planning and quality construction.</p>
+<p>தரமான கட்டுமானம், சிறந்த திட்டமிடல் மற்றும் வாடிக்கையாளர் நம்பிக்கையே எங்கள் நோக்கம்.</p>
+</section>
+
+<section id="services">
+<div class="heading">
+<h2>Our <span>Services</span></h2>
+<p>Complete construction solutions for your needs</p>
+</div>
+<div class="services">
+<div class="card"><h3>Residential Construction</h3><p>Independent houses, villas and dream homes.</p></div>
+<div class="card"><h3>Commercial Construction</h3><p>Commercial buildings and business spaces.</p></div>
+<div class="card"><h3>Renovation</h3><p>Home renovation, remodeling and improvements.</p></div>
+<div class="card"><h3>Planning & Design</h3><p>Building planning and design consultation.</p></div>
+</div>
+</section>
+
+<section id="projects">
+<div class="heading">
+<h2>Our <span>Projects</span></h2>
+<p>Our construction project portfolio</p>
+</div>
+<div class="projects">
+<div class="project">
+<img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700" alt="Completed house">
+<div class="project-info"><h3>Completed Projects</h3><p>Our successfully completed construction projects will be displayed here.</p><span class="status">COMPLETED</span></div>
+</div>
+<div class="project">
+<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=700" alt="Construction work">
+<div class="project-info"><h3>Ongoing Projects</h3><p>Construction projects currently in progress will be displayed here.</p><span class="status">IN PROGRESS</span></div>
+</div>
+<div class="project">
+<img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=700" alt="Building design">
+<div class="project-info"><h3>Upcoming Projects</h3><p>Future construction projects and planned developments.</p><span class="status">UPCOMING</span></div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="heading"><h2>Contact <span>Us</span></h2></div>
+<p>Let's build your dream together!</p>
+<p>Call: <a href="tel:7305389189">7305389189</a></p>
+<p>Call: <a href="tel:8124240026">8124240026</a></p>
+<a class="btn" href="https://wa.me/917305389189">CHAT ON WHATSAPP</a>
+</section>
+
+<footer>
+<p>© 2026 A S Construction. All Rights Reserved.</p>
+<p>Building Your Dreams Into Reality</p>
+</footer>
+
+</body>
+</html>
